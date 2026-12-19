@@ -8,12 +8,11 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: bd00b6da5c1e89c3a3be8d7a88c6c8f0e4babb1d393eda56cb3dc1537581460f
-  patches:
-    # Link the conda-forge libsais package instead of the vendored copy.
-    - use-system-libs.patch
 
 build:
-  script: {{ PYTHON }} -m pip install . -vv
+  script:
+    - INDEXED_BZIP2_BUILD_LIBSAIS=system {{ PYTHON }} -m pip install . -vv  # [not win]
+    - set "INDEXED_BZIP2_BUILD_LIBSAIS=system" && {{ PYTHON }} -m pip install . -vv  # [win]
   number: 0
   entry_points:
     - ibzip2 = indexed_bzip2:cli
