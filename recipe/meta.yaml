@@ -8,6 +8,9 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: bd00b6da5c1e89c3a3be8d7a88c6c8f0e4babb1d393eda56cb3dc1537581460f
+  patches:
+    # Support the older Linux headers in the conda-forge sysroot.
+    - sandbox-older-seccomp.patch
 
 build:
   script:
