@@ -1,5 +1,5 @@
 {% set name = "indexed_bzip2" %}
-{% set version = "2.0.1" %}
+{% set version = "2.1.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: db9698003d8af760ccfb7d4708d43582cccc0bfc226ce8218f1cd1de7525ca86
+  sha256: bd00b6da5c1e89c3a3be8d7a88c6c8f0e4babb1d393eda56cb3dc1537581460f
   patches:
     # Link the conda-forge libsais package instead of the vendored copy.
     - use-system-libs.patch
