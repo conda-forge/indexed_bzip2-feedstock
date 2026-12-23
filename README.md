@@ -3,9 +3,9 @@ About indexed_bzip2-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/indexed_bzip2-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/mxmlnkn/indexed_bzip2
+Home: https://github.com/mxmlnkn/librapidarchive
 
-Package license: MIT
+Package license: MIT OR Apache-2.0
 
 Summary: Fast random access to bzip2 files
 
